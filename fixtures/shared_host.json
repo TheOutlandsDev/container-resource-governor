@@ -1,0 +1,36 @@
+{
+  "initial_shares": {
+    "render-worker": 768,
+    "search-indexer": 1280
+  },
+  "polls": [
+    {"at": 0, "observations": {"render-worker": {"state": "idle"}, "search-indexer": {"state": "idle"}}},
+    {"at": 11, "observations": {"render-worker": {"state": "idle"}, "search-indexer": {"state": "idle"}}},
+    {"at": 22, "observations": {"render-worker": {"state": "idle"}, "search-indexer": {"state": "idle"}}},
+    {"at": 33, "observations": {"render-worker": {"state": "idle"}, "search-indexer": {"state": "idle"}}},
+    {"at": 44, "observations": {"render-worker": {"state": "idle"}, "search-indexer": {"state": "idle"}}},
+    {"at": 54, "observations": {"render-worker": {"state": "idle"}, "search-indexer": {"state": "idle"}}},
+    {"at": 55, "observations": {"render-worker": {"state": "idle"}, "search-indexer": {"state": "idle"}}},
+    {"at": 56, "observations": {"render-worker": {"state": "active"}, "search-indexer": {"state": "idle"}}},
+    {"at": 57, "observations": {"render-worker": {"state": "active"}, "search-indexer": {"state": "active"}}},
+    {"at": 58, "observations": {"render-worker": {"state": "idle"}, "search-indexer": {"state": "active"}}},
+    {
+      "at": 59,
+      "observations": {
+        "render-worker": {"state": "idle"},
+        "search-indexer": {"state": "idle", "observed_at": 50}
+      }
+    },
+    {"at": 60, "observations": {"render-worker": {"state": "idle"}}},
+    {"at": 61, "observations": {"render-worker": {"state": "idle"}, "search-indexer": {"state": "idle"}}},
+    {"at": 70, "observations": {"render-worker": {"state": "idle"}, "search-indexer": {"state": "idle"}}},
+    {"at": 82, "observations": {"render-worker": {"state": "idle"}, "search-indexer": {"state": "idle"}}},
+    {"at": 94, "observations": {"render-worker": {"state": "idle"}, "search-indexer": {"state": "idle"}}},
+    {"at": 106, "observations": {"render-worker": {"state": "idle"}, "search-indexer": {"state": "idle"}}},
+    {"at": 112, "observations": {"render-worker": {"state": "idle"}, "search-indexer": {"state": "idle"}}},
+    {"at": 113, "observations": {"render-worker": {"state": "idle"}, "search-indexer": {"state": "idle"}}},
+    {"at": 115, "observations": {"render-worker": {"state": "idle"}, "search-indexer": {"state": "idle"}}},
+    {"at": 116, "observations": {"render-worker": {"state": "idle"}, "search-indexer": {"state": "idle"}}},
+    {"at": 117, "observations": {"render-worker": {"state": "idle", "observed_at": 108}}}
+  ]
+}
