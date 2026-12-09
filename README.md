@@ -4,6 +4,8 @@ A portable demonstration of how I manage CPU priority for workloads sharing a Li
 
 ## Run locally
 
+[![CI on main](https://github.com/TheOutlandsDev/container-resource-governor/actions/workflows/verify.yml/badge.svg?branch=main&event=push)](https://github.com/TheOutlandsDev/container-resource-governor/actions/workflows/verify.yml?query=branch%3Amain+event%3Apush)
+
 Use Python 3.10 or later. The demo and tests use the standard library and run offline from this directory.
 
 ```sh
