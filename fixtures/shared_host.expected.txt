@@ -1,0 +1,24 @@
+Simulated seconds | phase / CPU shares
+t=  0 | render-worker cooldown / 1600 | search-indexer cooldown / 1600 | overlap no
+t= 11 | render-worker cooldown / 1600 | search-indexer cooldown / 1600 | overlap no
+t= 22 | render-worker cooldown / 1600 | search-indexer cooldown / 1600 | overlap no
+t= 33 | render-worker cooldown / 1600 | search-indexer cooldown / 1600 | overlap no
+t= 44 | render-worker cooldown / 1600 | search-indexer cooldown / 1600 | overlap no
+t= 54 | render-worker cooldown / 1600 | search-indexer cooldown / 1600 | overlap no
+t= 55 | render-worker idle / 400 | search-indexer idle / 400 | overlap no
+t= 56 | render-worker active / 1600 | search-indexer idle / 400 | overlap no
+t= 57 | render-worker active / 1600 | search-indexer active / 1600 | overlap yes
+t= 58 | render-worker cooldown / 1600 | search-indexer active / 1600 | overlap no
+t= 59 | render-worker cooldown / 1600 | search-indexer stale / 1600 | overlap no
+t= 60 | render-worker cooldown / 1600 | search-indexer missing / 1600 | overlap no
+t= 61 | render-worker cooldown / 1600 | search-indexer cooldown / 1600 | overlap no
+t= 70 | render-worker cooldown / 1600 | search-indexer cooldown / 1600 | overlap no
+t= 82 | render-worker cooldown / 1600 | search-indexer cooldown / 1600 | overlap no
+t= 94 | render-worker cooldown / 1600 | search-indexer cooldown / 1600 | overlap no
+t=106 | render-worker cooldown / 1600 | search-indexer cooldown / 1600 | overlap no
+t=112 | render-worker cooldown / 1600 | search-indexer cooldown / 1600 | overlap no
+t=113 | render-worker idle / 400 | search-indexer cooldown / 1600 | overlap no
+t=115 | render-worker idle / 400 | search-indexer cooldown / 1600 | overlap no
+t=116 | render-worker idle / 400 | search-indexer idle / 400 | overlap no
+t=117 | render-worker stale / 1600 | search-indexer missing / 1600 | overlap no
+Restored | render-worker 768 | search-indexer 1280
